@@ -10,8 +10,7 @@ This is a python programme for a bookstore which enables students to place order
 
 2 Phase_2_.ipynb Command line (notebook text boxes)
 
-
- Author
+Author
 
 | Name | Student ID | Contribution |
 
@@ -61,7 +60,7 @@ pip install notebook "gradio>=6,<7"
 jupyter notebook
 ```
 Open the notebook and run all of its cells from the top down.
----
+
 Phase 2: command-line version
 Run the two cells. The first contains the class code and the second runs the programme. Enter a student’s order and personal details.
 How to use it
@@ -96,7 +95,7 @@ Discount: AED 22.50
 VAT: AED 10.12
 Final amount: AED 212.62
 
- Phase 3: Gradio web version
+Phase 3: Gradio web version
 Again, run all of the cells. The final cell runs the programme. Gradio then displays a local URL (and for Colab, also a public URL).
 How to use it
 Enter a student’s order and personal details and click on ‘Start new order’. For each book, enter its title, cost (in AED) and quantity. Click on ‘Add book’. Repeat this for each book. As books are added, the shopping basket table is updated. Indicate if payment has been made (Yes/No). Click on ‘Generate receipt’ to see your receipt.
@@ -116,7 +115,6 @@ Test cases
 | 4 | Quantity `0` | Error message, item not added |
 | 5 | Payment no | "Receipt not approved." |
 4 Quantity = 0 Error message. Book not added. 5 payment=no Receipt not approved. 4 Quantity = 0 Error message. Book not added. 5 payment=no Receipt not approved. 6 Edit price data from scenario 3 and again attempt to add book. Add book button clicked. Book added to shopping basket.
----
 
 Limitations and future improvements
 
